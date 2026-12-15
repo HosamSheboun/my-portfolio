@@ -4,7 +4,7 @@ Personal portfolio built with HTML and Tailwind CSS.
 
 ## About
 
-I work on computer engineering and computer science projects involving embedded systems, robotics, AI integration, and software. My projects use microcontrollers like ESP32 and Arduino, sensors, and real time data pipelines. Outside of tech, I practice and coach karate (1st Dan black belt), speak Arabic, English, and basic Japanese, and am from Egypt with schooling in Qatar.
+I add some stuff about me and my background and my future.I used my old cv to enter college.
 
 ## Projects & Work
 
