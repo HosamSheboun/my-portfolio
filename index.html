@@ -1,14 +1,30 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" class="scroll-smooth">
 <head>
-	<title>Hosam's Portfolio</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Hosam Sheboun | Computer Engineering & CS Portfolio</title>
 	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+	<script>
+		tailwind.config = {
+			theme: {
+				extend: {
+					fontFamily: {
+						sans: ['Inter', 'sans-serif'],
+						mono: ['JetBrains Mono', 'monospace'],
+					}
+				}
+			}
+		}
+	</script>
 </head>
-<body class="text-center bg-gray-200 p-10">
-	<h1 class="text-green-500 text-5xl font-bold p-2">Hello this is my portfolio website.</h1>
-	<h3 class="text-gray-900">My name is: Hosam Ahmed Mohamed Abdelmohsen Sheboun</h3>
-	<p class="text-gray-700">I am from Egypt.</p>
-	<img src="https://t3.ftcdn.net/jpg/00/42/90/78/360_F_42907895_qbW5Aa3T6oEbyBcu8QJ94241lSGd0Fbg.webp" alt="Egypt national flag" class="w-64 rounded-lg shadow-lg mx-auto mt-4">
-	<a href="https://hackclub.com" class="inline-block mt-4 text-pink-600 underline hover:text-pink-800">Hack Club</a>
+<body class="bg-slate-950 text-slate-200 font-sans antialiased">
+	<main class="max-w-6xl mx-auto px-6 py-16">
+		<h1 class="text-4xl font-extrabold text-white">Hosam Ahmed Mohamed Abdelmohsen <span class="text-emerald-400">Sheboun</span></h1>
+		<p class="text-slate-400 mt-3">Computer Science and Engineering Student from Egypt.</p>
+	</main>
 </body>
 </html>
