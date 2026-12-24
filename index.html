@@ -1,311 +1,122 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hosam Sheboun - Computer Engineering &amp; CS</title>
+    <title>Hosam Sheboun</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    }
-                }
-            }
-        }
-    </script>
 </head>
-<body class="bg-neutral-950 text-neutral-300 font-sans antialiased selection:bg-neutral-200 selection:text-neutral-950">
+<body class="bg-black text-gray-300 p-4">
 
-    <nav class="sticky top-0 z-40 bg-neutral-950/85 backdrop-blur-md border-b border-neutral-900">
-        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="text-sm font-medium tracking-tight text-neutral-100 hover:text-white transition-colors">
-                Hosam Sheboun
-            </a>
-            <div class="hidden md:flex items-center gap-8 text-sm text-neutral-400">
-                <a href="#about" class="hover:text-neutral-100 transition-colors">About</a>
-                <a href="#skills" class="hover:text-neutral-100 transition-colors">Skills</a>
-                <a href="#projects" class="hover:text-neutral-100 transition-colors">Projects</a>
-                <a href="#achievements" class="hover:text-neutral-100 transition-colors">Achievements</a>
-                <a href="#leadership" class="hover:text-neutral-100 transition-colors">Leadership</a>
-            </div>
-            <a href="https://hackclub.com" target="_blank" rel="noopener noreferrer"
-               class="text-xs font-mono text-neutral-400 hover:text-neutral-100 border border-neutral-800 hover:border-neutral-700 px-3 py-1.5 rounded transition-colors">
-                Hack Club
-            </a>
-        </div>
-    </nav>
+    <div class="max-w-4xl mx-auto">
 
-    <header class="border-b border-neutral-900">
-        <div class="max-w-5xl mx-auto px-6 py-20 md:py-28">
-            <div class="grid md:grid-cols-12 gap-12 items-end">
-                <div class="md:col-span-8">
-                    <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-4">
-                        Professional at Computer Engineering and Computer Science
-                    </p>
-                    <h1 class="text-3xl sm:text-5xl font-semibold tracking-tight text-neutral-50 leading-[1.12] mb-6">
-                        Hosam Ahmed Mohamed Abdelmohsen Sheboun
-                    </h1>
-                    <p class="text-base sm:text-lg text-neutral-400 leading-relaxed max-w-2xl mb-8">
-                        First year Computer Science student at Egypt-Japan University of Science and Technology (E-JUST), working across embedded systems, robotics, machine learning integration, and software development with microcontrollers, sensors, and real time data pipelines.
-                    </p>
-                    <div class="flex flex-wrap items-center gap-3">
-                        <a href="#projects"
-                           class="px-5 py-2.5 text-sm font-medium bg-neutral-100 text-neutral-950 rounded hover:bg-white transition-colors">
-                            View Projects
-                        </a>
-                        <a href="#achievements"
-                           class="px-5 py-2.5 text-sm font-medium text-neutral-300 border border-neutral-800 rounded hover:border-neutral-700 hover:text-neutral-100 transition-colors">
-                            Achievements
-                        </a>
-                    </div>
-                </div>
-
-                <dl class="md:col-span-4 border-t md:border-t-0 md:border-l border-neutral-800/90 pt-8 md:pt-0 md:pl-8 space-y-5 text-sm">
-                    <div>
-                        <dt class="font-mono text-[11px] uppercase tracking-wider text-neutral-500 mb-1">Background</dt>
-                        <dd class="text-neutral-200">Egyptian blood, educated in Qatar, Future in shaa allah in japan</dd>
-                    </div>
-                    <div>
-                        <dt class="font-mono text-[11px] uppercase tracking-wider text-neutral-500 mb-1">University</dt>
-                        <dd class="text-neutral-200">Egypt-Japan University of Science and Technology (E-JUST) - Class of 2026 entrant</dd>
-                    </div>
-                    <div>
-                        <dt class="font-mono text-[11px] uppercase tracking-wider text-neutral-500 mb-1">High School</dt>
-                        <dd class="text-neutral-200">Tariq Bin Ziyad Secondary School (Class of 2026)</dd>
-                    </div>
-                    <div>
-                        <dt class="font-mono text-[11px] uppercase tracking-wider text-neutral-500 mb-1">Languages</dt>
-                        <dd class="text-neutral-200">Arabic (Native), English (Advanced), Japanese (intermediate)</dd>
-                    </div>
-                </dl>
+        <div class="border-b border-gray-800 pb-3 mb-6 flex justify-between items-center text-sm">
+            <b>Hosam Sheboun</b>
+            <div>
+                <a href="#about" class="mr-3 underline">About</a>
+                <a href="#skills" class="mr-3 underline">Skills</a>
+                <a href="#projects" class="mr-3 underline">Projects</a>
+                <a href="#achievements" class="mr-3 underline">Achievements</a>
+                <a href="#leadership" class="mr-3 underline">Leadership</a>
+                <a href="https://hackclub.com" target="_blank" class="underline">Hack Club</a>
             </div>
         </div>
-    </header>
 
-    <section id="about" class="border-b border-neutral-900">
-        <div class="max-w-5xl mx-auto px-6 py-20">
-            <div class="grid md:grid-cols-12 gap-8 md:gap-12">
-                <div class="md:col-span-4">
-                    <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-2">01</p>
-                    <h2 class="text-xl font-semibold text-neutral-100">Profile</h2>
+        <div class="border-b border-gray-800 pb-8 mb-8">
+            <p class="text-xs text-gray-500">Computer Engineering and CS</p>
+            <h1 class="text-2xl font-bold text-white mt-1">Hosam Ahmed Mohamed Abdelmohsen Sheboun</h1>
+            <p class="mt-3 text-sm">
+                First year Computer Science student at E-JUST. I work on embedded systems, robotics, ML stuff, and code.
+            </p>
+            <div class="mt-4 text-sm">
+                <a href="#projects" class="bg-gray-200 text-black px-3 py-1 mr-2">Projects</a>
+                <a href="#achievements" class="border border-gray-700 px-3 py-1">Achievements</a>
+            </div>
+
+            <div class="mt-6 border-t border-gray-800 pt-4 text-xs space-y-1 text-gray-400">
+                <div><b>Background:</b> Egyptian blood, educated in Qatar, future in shaa allah in Japan</div>
+                <div><b>University:</b> E-JUST - 2026 entrant</div>
+                <div><b>High School:</b> Tariq Bin Ziyad Secondary School (2026)</div>
+                <div><b>Languages:</b> Arabic, English, Japanese</div>
+            </div>
+        </div>
+
+        <div id="about" class="mb-8">
+            <h2 class="text-lg font-bold text-white border-b border-gray-800 pb-1 mb-2">01. Profile</h2>
+            <p class="text-sm mb-2">Freshman at E-JUST in Borg El Arab, doing CS and embedded hardware.</p>
+            <p class="text-sm">After 2026 high school I kept building ESP32 boards, sensors, wireless modules, and analytics scripts.</p>
+        </div>
+
+        <div id="skills" class="mb-8">
+            <h2 class="text-lg font-bold text-white border-b border-gray-800 pb-1 mb-3">02. Skills</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                <div class="border border-gray-800 p-3"><b>Languages:</b> Python, C++, JS, HTML/CSS</div>
+                <div class="border border-gray-800 p-3"><b>Embedded:</b> ESP32, Arduino, Raspberry Pi, sensors</div>
+                <div class="border border-gray-800 p-3"><b>AI/Data:</b> scikit-learn, neural nets, models</div>
+                <div class="border border-gray-800 p-3"><b>Tools:</b> Flask, Git, charts, architecture</div>
+            </div>
+        </div>
+
+        <div id="projects" class="mb-8">
+            <h2 class="text-lg font-bold text-white border-b border-gray-800 pb-1 mb-3">03. Projects</h2>
+            <div class="space-y-4 text-sm">
+                <div class="border border-gray-800 p-3">
+                    <b>AI Environmental Safety Drone</b>
+                    <p class="text-gray-400 mt-1">Gas/thermal sensors, wireless comms, ESP32 ML tests.</p>
                 </div>
-                <div class="md:col-span-8 space-y-4 text-neutral-300 leading-relaxed">
-                    <p>
-                        I am a freshman college student at Egypt Japan University of Science and Technology (E-JUST) in Borg El Arab, Egypt, specializing in Computer Engineering and Computer Science, with hands on work in embedded systems, robotics, AI based applications, and software development.
-                    </p>
-                    <p>
-                        After graduating from high school in 2026 and earning admission to E-JUST, I have continued building hardware integrated systems around microcontrollers, sensors, and real time data processing including memory constrained machine learning on ESP32 hardware, wireless control modules, and end to end sensor analytics software aimed at safety, automation, and efficiency.
-                    </p>
+                <div class="border border-gray-800 p-3">
+                    <b>Vehicle Speed Control</b>
+                    <p class="text-gray-400 mt-1">Color detection first, then HC-12 wireless speed control.</p>
+                </div>
+                <div class="border border-gray-800 p-3">
+                    <b>Sensor Analytics Platform</b>
+                    <p class="text-gray-400 mt-1">Python + dashboard for sensor data and alerts.</p>
+                </div>
+                <div class="border border-gray-800 p-3">
+                    <b>Robotics Competition Bots</b>
+                    <p class="text-gray-400 mt-1">Sumo and football bots using Arduino and sensors.</p>
                 </div>
             </div>
         </div>
-    </section>
 
-    <section id="skills" class="border-b border-neutral-900 bg-neutral-900/20">
-        <div class="max-w-5xl mx-auto px-6 py-20">
-            <div class="mb-12">
-                <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-2">02</p>
-                <h2 class="text-xl font-semibold text-neutral-100">Technical Skills</h2>
-            </div>
-
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-neutral-800/80">
-                <div class="p-6 border-r border-b border-neutral-800/80 bg-neutral-950/60">
-                    <h3 class="font-mono text-xs uppercase tracking-wider text-neutral-400 mb-4">Programming Languages</h3>
-                    <p class="text-sm text-neutral-200 leading-relaxed">
-                        Python, C++, JavaScript, HTML &amp; CSS
-                    </p>
-                </div>
-
-                <div class="p-6 border-r border-b border-neutral-800/80 bg-neutral-950/60">
-                    <h3 class="font-mono text-xs uppercase tracking-wider text-neutral-400 mb-4">Embedded Systems &amp; IoT</h3>
-                    <p class="text-sm text-neutral-200 leading-relaxed">
-                        ESP32, Arduino, Raspberry Pi, Sensors &amp; Actuators
-                    </p>
-                </div>
-
-                <div class="p-6 border-r border-b border-neutral-800/80 bg-neutral-950/60">
-                    <h3 class="font-mono text-xs uppercase tracking-wider text-neutral-400 mb-4">AI &amp; Data</h3>
-                    <p class="text-sm text-neutral-200 leading-relaxed">
-                        Scikit learn, Predictive Modelling, Neural Networks, Model Integration
-                    </p>
-                </div>
-
-                <div class="p-6 border-r border-b border-neutral-800/80 bg-neutral-950/60">
-                    <h3 class="font-mono text-xs uppercase tracking-wider text-neutral-400 mb-4">Software &amp; Tools</h3>
-                    <p class="text-sm text-neutral-200 leading-relaxed">
-                        Flask, Git, System Architecture, Algorithm Optimization, Data Visualization
-                    </p>
-                </div>
-
-                <div class="p-6 border-r border-b border-neutral-800/80 bg-neutral-950/60">
-                    <h3 class="font-mono text-xs uppercase tracking-wider text-neutral-400 mb-4">Systems &amp; Integration</h3>
-                    <p class="text-sm text-neutral-200 leading-relaxed">
-                        Hardware &amp; Software Integration, Real Time Systems, Signal Processing, Security &amp; Encryption
-                    </p>
-                </div>
-
-                <div class="p-6 border-r border-b border-neutral-800/80 bg-neutral-950/60">
-                    <h3 class="font-mono text-xs uppercase tracking-wider text-neutral-400 mb-4">Languages</h3>
-                    <p class="text-sm text-neutral-200 leading-relaxed">
-                        Arabic (Native), English (Advanced), Japanese (Intermediate)
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="border-b border-neutral-900">
-        <div class="max-w-5xl mx-auto px-6 py-20">
-            <div class="mb-12">
-                <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-2">03</p>
-                <h2 class="text-xl font-semibold text-neutral-100">Major Projects</h2>
-            </div>
-
-            <div class="divide-y divide-neutral-800/80 border-t border-b border-neutral-800/80">
-                <article class="py-10 grid md:grid-cols-12 gap-6">
-                    <div class="md:col-span-4">
-                        <h3 class="text-lg font-medium text-neutral-100">AI Based Environmental Safety Drone System</h3>
-                        <p class="font-mono text-xs text-neutral-500 mt-1">Lead Developer &amp; Designer</p>
-                    </div>
-                    <div class="md:col-span-8 space-y-3 text-sm text-neutral-300 leading-relaxed">
-                        <p>
-                            Built a prototype embedded monitoring drone combining gas sensors, thermal imaging, encrypted wireless communication, and AI based anomaly detection to flag industrial hazards in real time.
-                        </p>
-                        <p class="text-neutral-400">
-                            Developed Python algorithms for real time predictive safety analysis and deployed memory optimized machine learning models onto ESP32 microcontrollers across iterative testing cycles.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="py-10 grid md:grid-cols-12 gap-6">
-                    <div class="md:col-span-4">
-                        <h3 class="text-lg font-medium text-neutral-100">Intelligent Vehicle Speed Control System</h3>
-                        <p class="font-mono text-xs text-neutral-500 mt-1">Two Phase Hardware &amp; Control System</p>
-                    </div>
-                    <div class="md:col-span-8 space-y-3 text-sm text-neutral-300 leading-relaxed">
-                        <p>
-                            <span class="text-neutral-100 font-medium">Phase 1 - Color Based Detection:</span> Used visual sensors and real time image processing to detect road signals and adjust vehicle speed automatically.
-                        </p>
-                        <p class="text-neutral-400">
-                            <span class="text-neutral-200 font-medium">Phase 2 - Wireless Communication Upgrade:</span> Replaced color detection with HC-12 wireless modules for signal based speed regulation across multiple vehicles with revised control software.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="py-10 grid md:grid-cols-12 gap-6">
-                    <div class="md:col-span-4">
-                        <h3 class="text-lg font-medium text-neutral-100">Sensor Data Analytics Platform</h3>
-                        <p class="font-mono text-xs text-neutral-500 mt-1">IoT Telemetry &amp; Analytics</p>
-                    </div>
-                    <div class="md:col-span-8 space-y-3 text-sm text-neutral-300 leading-relaxed">
-                        <p>
-                            Created a Python platform for real time environmental sensor processing, visualization, and analysis, paired with a web dashboard and mobile app for remote monitoring, interactive control, and live notifications.
-                        </p>
-                        <p class="font-mono text-xs text-neutral-400">
-                            Pipeline: Sensor Acquisition &rarr; Processing &rarr; Visualization &rarr; AI Predictive Alerts
-                        </p>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section id="achievements" class="border-b border-neutral-900 bg-neutral-900/20">
-        <div class="max-w-5xl mx-auto px-6 py-20">
-            <div class="mb-12">
-                <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-2">04</p>
-                <h2 class="text-xl font-semibold text-neutral-100">Achievements &amp; Research</h2>
-            </div>
-
-            <ul class="grid sm:grid-cols-2 gap-6 text-sm">
-                <li class="bg-neutral-950 border border-neutral-800/90 rounded p-6">
-                    <p class="font-mono text-xs text-neutral-500 mb-1">University Admission</p>
-                    <h3 class="text-base font-medium text-neutral-100 mb-2">Accepted to E-JUST (2026)</h3>
-                    <p class="text-neutral-400 leading-relaxed">
-                        Got accepted to Egypt Japan University of Science and Technology (E-JUST) in Computer Science, and currently facing terrible exams from ruthless doctors, yeah they never leave us to sleep or rest.
-                    </p>
-                </li>
-
-                <li class="bg-neutral-950 border border-neutral-800/90 rounded p-6">
-                    <p class="font-mono text-xs text-neutral-500 mb-1">Arab Robotics Competition</p>
-                    <h3 class="text-base font-medium text-neutral-100 mb-2">3rd Place / Algorithm &amp; Strategy</h3>
-                    <p class="text-neutral-400 leading-relaxed">
-                        Placed 3rd in the Algorithm &amp; Strategy category in regional robotics competition.
-                    </p>
-                </li>
-
-                <li class="bg-neutral-950 border border-neutral-800/90 rounded p-6">
-                    <p class="font-mono text-xs text-neutral-500 mb-1">Arab Robotics Competition</p>
-                    <h3 class="text-base font-medium text-neutral-100 mb-2">3rd Place / Ball Collector Robot Challenge</h3>
-                    <p class="text-neutral-400 leading-relaxed">
-                        Placed 3rd in the Ball Collector Robot Challenge, combining control programming and mechanical integration.
-                    </p>
-                </li>
-
-                <li class="bg-neutral-950 border border-neutral-800/90 rounded p-6">
-                    <p class="font-mono text-xs text-neutral-500 mb-1">Independent Research</p>
-                    <h3 class="text-base font-medium text-neutral-100 mb-2">Real Time Embedded Systems</h3>
-                    <p class="text-neutral-400 leading-relaxed">
-                        Conducted independent research on real time embedded systems and prepared technical documentation toward preprint publication.
-                    </p>
-                </li>
-
-                <li class="bg-neutral-950 border border-neutral-800/90 rounded p-6 sm:col-span-2">
-                    <p class="font-mono text-xs text-neutral-500 mb-1">STEM Competitions</p>
-                    <h3 class="text-base font-medium text-neutral-100 mb-2">National &amp; Regional Recognition</h3>
-                    <p class="text-neutral-400 leading-relaxed">
-                        Built robotics and embedded prototypes under strict time and hardware constraints across national and regional STEM events.
-                    </p>
-                </li>
+        <div id="achievements" class="mb-8">
+            <h2 class="text-lg font-bold text-white border-b border-gray-800 pb-1 mb-3">04. Achievements</h2>
+            <ul class="list-disc pl-5 text-sm space-y-2">
+                <li><b>participated in a real sumo robot competition made with steeeeeel!</b> did not get any place and the robot burnt, this should not make me feel bad but u know life never gaurnteed anything</li>
+                <li><b>Accepted to E-JUST (2026)</b></li>
+                <li><b>Ibticar</b>, device to help disabled people to survive and not get lost as well as helping their parents to keep an eye on them, did not get a places due to the ar of iran on qatar =(</li>
+                <li><b>3rd Place - Arab Robotics Competition</b>, Algorithm and Strategy</li>
+                <li><b>3rd Place - Arab Robotics Competition</b>, ping pong balls Collector</li>
+                <li><b>2nd Place - Ibticar</b>, Realtime drone data collector for safety and monitoring</li>
+                <li><b>1st Place - Ibticar</b>, car speed limiter device using hc-12 (upgraded)</li>
+                <li><b>1st Place - Ibticar</b>, car speed limiter device using colors</li>
+                <li><b>4th Place - Robotics Competition lego rev3</b>, Sumo bot competition</li>
+                <li><b>3rd Place - Robotics Competition lego rev3</b>, Football bot competition</li>
             </ul>
         </div>
-    </section>
 
-    <section id="leadership" class="border-b border-neutral-900">
-        <div class="max-w-5xl mx-auto px-6 py-20">
-            <div class="mb-12">
-                <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-2">05</p>
-                <h2 class="text-xl font-semibold text-neutral-100">Leadership &amp; Athletics</h2>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-8 text-sm">
-                <div class="bg-neutral-900/40 border border-neutral-800/90 rounded p-7">
-                    <h3 class="text-base font-semibold text-neutral-100 mb-1">Founder &amp; Team Leader of The Quantum Paradox</h3>
-                    <p class="font-mono text-xs text-neutral-500 mb-4">STEM Teams &amp; Project Workflows</p>
-                    <p class="text-neutral-300 leading-relaxed">
-                        Directed design, development, and testing across STEM projects, mentored peers in coding and electronics, led school competition teams, and established structured workflows and version control practices.
-                    </p>
+        <div id="leadership" class="mb-8">
+            <h2 class="text-lg font-bold text-white border-b border-gray-800 pb-1 mb-3">05. Leadership</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                <div class="border border-gray-800 p-3">
+                    <b>The Quantum Paradox</b>
+                    <p class="text-gray-400 mt-1">Led STEM projects and basic Git workflows.</p>
                 </div>
-
-                <div class="bg-neutral-900/40 border border-neutral-800/90 rounded p-7">
-                    <h3 class="text-base font-semibold text-neutral-100 mb-1">Karate: 1st Dan Black Belt &amp; Coaching</h3>
-                    <p class="font-mono text-xs text-neutral-500 mb-4">Qatar Taekwondo, Judo &amp; Karate Federation</p>
-                    <p class="text-neutral-300 leading-relaxed">
-                        Homologated 1st Dan Black Belt and International Karate Referee Course participant (Kata and Kumite). Mentored young athletes to gold and silver medals in local and national events, alongside physical conditioning and coaching.
-                    </p>
+                <div class="border border-gray-800 p-3">
+                    <b>Karate - 1st Dan Black Belt</b>
+                    <p class="text-gray-400 mt-1">Qatar Taekwondo, Judo and Karate Federation referee course and coaching.</p>
                 </div>
             </div>
         </div>
-    </section>
 
-    <footer class="bg-neutral-950">
-        <div class="max-w-5xl mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
-            <p>Hosam Ahmed Mohamed Abdelmohsen Sheboun</p>
-            <div class="flex items-center gap-6">
-                <a href="https://hackclub.com" target="_blank" rel="noopener noreferrer" class="hover:text-neutral-300 transition-colors">
-                    Hack Club
-                </a>
-                <a href="#" class="hover:text-neutral-300 transition-colors">Top</a>
+        <div class="border-t border-gray-800 pt-4 text-xs text-gray-500 flex justify-between">
+            <span>Hosam Sheboun</span>
+            <div>
+                <a href="https://hackclub.com" target="_blank" class="underline mr-3">Hack Club</a>
+                <a href="#" class="underline">go up</a>
             </div>
         </div>
-    </footer>
+
+    </div>
 
 </body>
 </html>
